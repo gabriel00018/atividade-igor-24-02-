@@ -1,0 +1,10 @@
+.gridSection {
+    padding: 0 50px 60px 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
